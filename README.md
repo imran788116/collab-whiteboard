@@ -76,7 +76,7 @@ There is **no login, no registration and no database**. Everything runs 100% loc
 ## 3. Project structure
 
 ```
-project-root/
+rtCWB/
 ├── README.md
 │
 ├── client/                          
