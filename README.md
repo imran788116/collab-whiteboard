@@ -2,7 +2,7 @@
 
 A real-time collaborative whiteboard built with **React**, **Node.js + Express** and **Socket.IO**. Share a room code, and everyone in the room draws on the same board at the same time, with live cursors, undo/redo and a live user count.
 
-There is **no login, no registration and no database**. Everything runs 100% locally on your own machine.
+There is **no login, no registration and no separate database**. Everything runs 100% locally on your own machine.
 
 ---
 
