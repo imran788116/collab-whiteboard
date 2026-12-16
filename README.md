@@ -2,7 +2,7 @@
 
 A real-time collaborative whiteboard built with **React**, **Node.js + Express** and **Socket.IO**. Share a room code, and everyone in the room draws on the same board at the same time, with live cursors, undo/redo and a live user count.
 
-There is **no login, no registration and no separate database**. Everything runs 100% locally on your own machine.
+There is **no login, no registration and no separate database**. Everything runs 100% locally on your own devices.
 
 ---
 
@@ -28,7 +28,7 @@ There is **no login, no registration and no separate database**. Everything runs
 **Room management**
 - Join with a 6-8 character alphanumeric code (letters and numbers only, not case sensitive)
 - A room is created automatically if it doesn't exist
-- When the **last person leaves** (Leave button, closed tab or lost connection), the room is **deleted**. The same code can then be reused for a fresh, empty board
+- When the **last person leaves** (Leave button, closed tab or lost connection), the room is **deleted**. The same code can then    be reused for a fresh, empty board
 
 **Drawing**
 - Pencil in four colours: black, red, blue, green
@@ -47,7 +47,7 @@ There is **no login, no registration and no separate database**. Everything runs
 
 ## 2. Tech stack and what each tool is used for
 
-### Frontend (`client/`)
+### `client/`
 
 | Tool | Version | What it is used for |
 |---|---|---|
@@ -60,7 +60,7 @@ There is **no login, no registration and no separate database**. Everything runs
 | **Fetch API** | built in | Calls the REST endpoint to join/create a room |
 | **Plain CSS** | n/a | All styling in `index.css`, no framework needed |
 
-### Backend (`server/`)
+### `server/`
 
 | Tool | Version | What it is used for |
 |---|---|---|
@@ -135,7 +135,11 @@ rtCWB/
 
 ---
 
+
+
+
 ## 4. How it works
+
 
 ### 4.1 Overall architecture
 
@@ -152,6 +156,8 @@ rtCWB/
                          (local mirror, no database)
 ```
 [![Architecture diagram of imran788116/collab-whiteboard](https://gitdiagram.com/imran788116/collab-whiteboard/diagram.png)](https://gitdiagram.com/imran788116/collab-whiteboard?utm_source=readme&utm_medium=picture)
+
+
 ### 4.2 Joining a room
 
 1. The user types a code in `RoomJoin`. The client checks it matches 6-8 letters/numbers.
@@ -408,7 +414,7 @@ To wipe everything manually: stop the server, delete `server/data/rooms.json`, s
 ## 11. Limitations
 
 - Rooms exist only while someone is in them. They are not meant for long-term storage.
-- Undo and redo apply to your own strokes drawn in the current connection. After a refresh you can't undo earlier strokes, though they stay on the board.
+- Undo and redo apply to your own strokes drawn in the current connection. After a refresh you can't undo earlier strokes, though   they stay on the board.
 - There is no eraser, shapes, text or image export.
 - One Node process holds all rooms in memory, which is fine for local use and small groups, but not for large-scale deployment.
 
