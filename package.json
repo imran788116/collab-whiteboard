@@ -1,0 +1,12 @@
+{
+  "name": "rtcwb",
+  "version": "1.0.0",
+  "description": "Everything runs locally. The server keeps rooms in memory and saves them to `server/data/rooms.json`.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}
