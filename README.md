@@ -413,7 +413,7 @@ To wipe everything manually: stop the server, delete `server/data/rooms.json`, s
 - One Node process holds all rooms in memory, which is fine for local use and small groups, but not for large-scale deployment.
 
 ---
-
+[![Architecture diagram of imran788116/collab-whiteboard](https://gitdiagram.com/imran788116/collab-whiteboard/diagram.png)](https://gitdiagram.com/imran788116/collab-whiteboard?utm_source=readme&utm_medium=picture)
 ## 12. Possible improvements
 
 - Eraser, shapes, text and colour picker
